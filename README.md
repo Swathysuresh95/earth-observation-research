@@ -93,4 +93,4 @@ The workflows above are conceptual summaries of established scientific approache
 - [CO₂ visualisation prototype](https://github.com/Swathysuresh95/AR_WEB_CO2) — web-based 3D environmental data visualisation.
 - [Published research on constructed wetlands](https://doi.org/10.46488/NEPT.2023.v22i01.047) — Nature Environment and Pollution Technology (2023).
 
-[Research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
+[Research portfolio](https://swathy-suresh-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
